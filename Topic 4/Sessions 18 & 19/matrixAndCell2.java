@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class matrisAndCell2
+public class matrixAndCell2
 {
     public static int[][] readIntMatrix(Scanner keyboard)
     {
