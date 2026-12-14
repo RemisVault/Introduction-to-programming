@@ -40,19 +40,23 @@ public class squareIntMatrixx2
                 for (int j = i+1; j<w.length; j++) 
                     {
 
-                        if (i != j) 
-                            {
-                                int temp = w[i][j];
-                                w[i][j] = w[j][i];
-                                w[j][i] = temp;
-                            }
-                        System.out.printf("%d ", w[i][j]);
+                        int temp = w[i][j];
+                        w[i][j] = w[j][i];
+                        w[j][i] = temp;
 
                     }
-                System.out.println();
-
+                
             }
+        for (int s = 0; s<w.length;s++) 
+                    {
+                    for (int d = 0; d<w[0].length; d++) 
+                        {
 
+                            System.out.printf("%d ", w[s][d]);
+
+                        }
+                    System.out.println();
+                    }
     }
 
     public static void main(String[] args) 
