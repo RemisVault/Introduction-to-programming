@@ -20,7 +20,7 @@ public class squareIntMatrixx2
         for (int i = 0; i<w.length;i++) 
             {
 
-                for (int j = i + 1; j<w[0].length; j++) 
+                for (int j = 0; j<w[0].length; j++) 
                     {
 
                         System.out.printf("Introduce a value for M[%d][%d]: ", i, j);
@@ -37,7 +37,7 @@ public class squareIntMatrixx2
         for (int i = 0; i<w[0].length;i++) 
             {
 
-                for (int j = 0; j<w.length; j++) 
+                for (int j = i+1; j<w.length; j++) 
                     {
 
                         if (i != j) 
