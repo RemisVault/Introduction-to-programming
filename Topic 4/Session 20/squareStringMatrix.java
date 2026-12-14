@@ -64,7 +64,6 @@ public class squareStringMatrix
         char [][] matrix = matrix(keyboard);
         wordOut(matrix, keyboard);
 
-
     }
 
 }
