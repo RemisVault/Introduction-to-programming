@@ -1,7 +1,10 @@
 public class rectangle 
 {
 
-    private int x, y, base, height;
+    private int x;
+    private int y;
+    private int base;
+    private int height;
 
     public int getX() 
     {
@@ -92,4 +95,46 @@ public class rectangle
         return base + base + height + height;
 
     }
+
+    public rectangle() 
+    {
+
+        this.x = 0;
+        this.y = 0;
+        this.base = 1;
+        this.height = 1;
+
+    }
+
+    public rectangle(rectangle other) 
+    {
+        if (other != null) 
+        {
+            this.x = other.x;
+            this.y = other.y;
+            this.base = other.base;
+            this.height = other.height;
+        }
+
+    }
+
+    public rectangle(int base, int height) 
+    {
+
+        this();
+        setBase(base);
+        setHeight(height);
+
+    }
+
+    public rectangle (int x, int y, int base, int height) 
+    {
+
+        setX(x);
+        setY(y);
+        setBase(base);
+        setHeight(height);        
+
+    }
+
 }
