@@ -21,9 +21,10 @@ public class RectangleTest
                 r3.getX(), r3.getY(), r3.getBase(), r3.getHeight(), r3.calculatePerimeter(), r3.calculateArea());
         System.out.printf("R4: X = %d, Y = %d. base = %d, height = %d, perimeter = %d, area = %d\n",
                 r4.getX(), r4.getY(), r4.getBase(), r4.getHeight(), r4.calculatePerimeter(), r4.calculateArea());
+        System.out.printf("%b\n", r2.equals(r3));
+        System.out.printf("%b\n", r1.equals(r3));
+        System.out.printf("%s\n", r1);
         
-        
-
     }
 
 }

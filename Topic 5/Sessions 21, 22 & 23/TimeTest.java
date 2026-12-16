@@ -21,7 +21,13 @@ public class TimeTest
         System.out.printf("Time 4: %d:%d:%d%n",
                 time4.getHour(), time4.getMinutes(), time4.getSeconds());
 
-        System.out.printf("Time 4: %d seconds have passed since midnight%n",
+        System.out.printf("Time 4: %d seconds have passed since midnight\n",
                 time4.secondsFromMidnight());
+        
+        System.out.printf("%b\n", time1.equals(time2));
+        System.out.printf("%b\n", time3.equals(time4));
+        System.out.printf("%s\n", time3);
+
+
     }
 }

@@ -137,4 +137,30 @@ public class rectangle
 
     }
 
+    public boolean equals(Object obj) 
+    {
+
+        if (obj instanceof rectangle) 
+        {
+            rectangle other = (rectangle) obj;
+            return this.base == other.base 
+                && this.height == other.height
+                && this.x == other.x
+                && this.y == other.y;
+        } else 
+            {
+
+                return false;
+
+            }
+
+    }
+
+    public String toString() 
+    {
+
+        return String.format("x = %d, y = %d, base = %d, height = %d", x, y, base, height);
+
+    }
+
 }

@@ -96,5 +96,30 @@ public class Time
         setHour(hour);
 
     }
+    /**    
+     * Compares two instances of an object
+     * @param obj
+     * @return true/false 
+     */
+    public boolean equals(Object obj) 
+    {
+
+        if (obj instanceof Time) 
+            {
+                Time other = (Time)obj;
+                return this.hour == other.hour
+                    && this.minutes == other.minutes
+                    && this.seconds == other.seconds;
+
+            } else {return false;}
+
+    }
+
+    public String toString() 
+    {
+
+        return String.format("%d:%d:%d", hour, minutes, seconds);
+
+    }
 
 }
